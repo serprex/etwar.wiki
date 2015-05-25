@@ -8,6 +8,8 @@ EX:DECKS is a list. 0 is General deck, etc. Deck format is going to be RLE encod
 
 EX:SIDES is the sideboards of EX:DECKS, EX:DECKS contains both deck & sideboard combined. EX:SIDES is used to split sideboard & decks in interface
 
+Need somewhere to store relic count, dirk count. Could be more fields in VAULT hash
+
 Public information for standings:
 Sum size of EX:VAULT vaults, include discardcount, salvagecount
 
